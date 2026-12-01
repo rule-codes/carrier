@@ -1,0 +1,10 @@
+description: "The Carrier super-protocol for phantom-typed value wrappers in Swift."
+topics:
+  - primitives
+  - type-safety
+  - ownership
+  - phantom-types
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
