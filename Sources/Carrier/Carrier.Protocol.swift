@@ -19,3 +19,6 @@ where
         self.init(underlying)
     }
 }
+
+@available(*, deprecated, message: "rewrite: Carrier.`Protocol`")
+public typealias Carrying = Carrier.`Protocol`
