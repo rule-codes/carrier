@@ -13,11 +13,6 @@ let package = Package(
     ],
     products: [
         .library(name: "Carrier", targets: ["Carrier"]),
-
-        .library(
-            name: "Carrier Foundation Integration",
-            targets: ["Carrier Foundation Integration"]
-        ),
         .library(name: "Carrier Test Support", targets: ["Carrier Test Support"]),
     ],
     dependencies: [],
@@ -26,14 +21,6 @@ let package = Package(
             name: "Carrier",
             dependencies: [],
             path: "Sources/Carrier"
-        ),
-
-        .target(
-            name: "Carrier Foundation Integration",
-            dependencies: [
-                .target(name: "Carrier")
-            ],
-            path: "Sources/Carrier Foundation Integration"
         ),
         .target(
             name: "Carrier Test Support",
