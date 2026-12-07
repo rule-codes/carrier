@@ -18,10 +18,11 @@
                 Benchmark.consume(value.underlying)
                 let owned = Owned(raw: 7)
                 Benchmark.consume(owned.underlying.raw)
-                var storage: InlineArray<3, Int> = [1, 2, 3]
+                let storage: InlineArray<3, Int> = [1, 2, 3]
                 let span = storage.span
                 Benchmark.consume(span.underlying.count)
-                let mutable = storage.mutableSpan
+                var target: InlineArray<3, Int> = [1, 2, 3]
+                let mutable = target.mutableSpan
                 Benchmark.consume(mutable.underlying.count)
             }
         }
@@ -31,10 +32,11 @@
             Self.record("Carrier.`Protocol`.init(_:)", expected: 0) {
                 Benchmark.consume(Int(7 as Int))
                 Benchmark.consume(Owned(Owned(raw: 7)).raw)
-                var storage: InlineArray<3, Int> = [1, 2, 3]
+                let storage: InlineArray<3, Int> = [1, 2, 3]
                 let span = Swift.Span<Int>(storage.span)
                 Benchmark.consume(span.count)
-                let mutable = Swift.MutableSpan<Int>(storage.mutableSpan)
+                var target: InlineArray<3, Int> = [1, 2, 3]
+                let mutable = Swift.MutableSpan<Int>(target.mutableSpan)
                 Benchmark.consume(mutable.count)
             }
         }
