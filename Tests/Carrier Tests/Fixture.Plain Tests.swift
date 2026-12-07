@@ -73,6 +73,6 @@ extension `Fixture.Plain Tests`.`Plain carriers preserve their stored integer va
     @Test
     func `Plain reflects Underlying = Int and Domain = Never`() {
         let c = Fixture.Plain(7)
-        #expect(Fixture.describe(c) == "Carrier<Int> with Domain Never")
+        #expect(Fixture.describe(c) == Fixture.Description(underlying: ObjectIdentifier(Int.self), domain: ObjectIdentifier(Never.self)))
     }
 }

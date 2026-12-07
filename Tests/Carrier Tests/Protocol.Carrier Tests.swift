@@ -27,7 +27,7 @@ extension `Protocol.Carrier Tests`.`Carrier constraints expose underlying values
     func `describe reflects Underlying and Domain at type level`() {
         let c = Fixture.Plain(7)
         let desc = Fixture.describe(c)
-        #expect(desc == "Carrier<Int> with Domain Never")
+        #expect(desc == Fixture.Description(underlying: ObjectIdentifier(Int.self), domain: ObjectIdentifier(Never.self)))
     }
 
     @Test
@@ -41,6 +41,6 @@ extension `Protocol.Carrier Tests`.`Carrier constraints expose underlying values
 
         let c = Fixture.Plain(42)
         let d = Fixture.describe(domain: type(of: c))
-        #expect(d == "Never")
+        #expect(d == ObjectIdentifier(Never.self))
     }
 }

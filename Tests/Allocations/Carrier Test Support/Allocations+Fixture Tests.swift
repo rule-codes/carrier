@@ -14,14 +14,14 @@
 
         @Test
         func `Fixture describe`() {
-            Self.record("Fixture.describe(_:)", expected: 1) {
+            Self.record("Fixture.describe(_:)", expected: 0) {
                 Benchmark.consume(Fixture.describe(Fixture.Plain(7)))
             }
         }
 
         @Test
         func `Fixture describe domain`() {
-            Self.record("Fixture.describe(domain:)", expected: 1) {
+            Self.record("Fixture.describe(domain:)", expected: 0) {
                 Benchmark.consume(Fixture.describe(domain: Fixture.Plain.self))
             }
         }
