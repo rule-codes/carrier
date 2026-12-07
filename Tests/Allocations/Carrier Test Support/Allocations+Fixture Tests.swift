@@ -20,6 +20,13 @@
         }
 
         @Test
+        func `Fixture Description init`() {
+            Self.record("Fixture.Description.init(underlying:domain:)", expected: 0) {
+                Benchmark.consume(Fixture.Description(underlying: ObjectIdentifier(Int.self), domain: ObjectIdentifier(Never.self)))
+            }
+        }
+
+        @Test
         func `Fixture describe domain`() {
             Self.record("Fixture.describe(domain:)", expected: 0) {
                 Benchmark.consume(Fixture.describe(domain: Fixture.Plain.self))
