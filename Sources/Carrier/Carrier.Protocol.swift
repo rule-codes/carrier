@@ -1,8 +1,3 @@
-extension Carrier {
-
-    public typealias `Protocol` = _CarrierProtocol
-}
-
 extension Carrier.`Protocol`
 where
     Self: ~Copyable & ~Escapable,
@@ -19,6 +14,3 @@ where
         self.init(underlying)
     }
 }
-
-@available(*, deprecated, message: "rewrite: Carrier.`Protocol`")
-public typealias Carrying = Carrier.`Protocol`
