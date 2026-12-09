@@ -1,6 +1,6 @@
 # carrier
 
-Use this package when you write code that should accept any value wrapping an underlying representation, generically over whether that wrapper or its underlying value is copyable or escapable: constrain on `Carrier.Protocol` (for example `some Carrier.Protocol<Int>`) and read `underlying`, or conform your own wrapper to it. `Domain` is a phantom tag that keeps two carriers of the same `Carrier.Protocol.Underlying` apart; `Never` means the carrier has no domain. To get a ready-made wrapper that tags an underlying value with a domain, use the sibling package swift-tagged instead of conforming a new type.
+Use this package when you write code that should accept any value wrapping an underlying representation, generically over whether that wrapper or its underlying value is copyable or escapable: constrain on `Carrier.Protocol` (for example `some Carrier.Protocol<Int>`) and read `underlying`, or conform your own wrapper to it. `Domain` is a phantom tag that keeps two carriers of the same `Carrier.Protocol.Underlying` apart; `Never` means the carrier has no domain. To get a ready-made wrapper that tags an underlying value with a domain, use the sibling package tagged instead of conforming a new type.
 
 ## Laws
 
