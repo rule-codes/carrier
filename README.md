@@ -1,10 +1,78 @@
 # carrier
 
-Use this package when you write code that should accept any value wrapping an underlying representation, generically over whether that wrapper or its underlying value is copyable or escapable: constrain on `Carrier.Protocol` (for example `some Carrier.Protocol<Int>`) and read `underlying`, or conform your own wrapper to it. `Domain` is a phantom tag that keeps two carriers of the same `Carrier.Protocol.Underlying` apart; `Never` means the carrier has no domain. To get a ready-made wrapper that tags an underlying value with a domain, use the sibling package tagged instead of conforming a new type.
+Use this package when you write code that should accept any value wrapping an underlying representation, generically over whether that wrapper or its underlying value is copyable or escapable: constrain on Carrier.Protocol (for example some Carrier.Protocol<Int>) and read underlying, or conform your own wrapper to it.
+
+Class: atom.
+
+## Products
+
+- `Carrier` (library)
+- `Carrier Test Support` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Carrier
+
+- `Bool.Underlying` (typealias)
+- `Carrier` (enum)
+- `Carrier.Bitwise` (enum)
+- `Carrier.Bitwise.Protocol` (protocol)
+- `Carrier.Protocol` (typealias)
+- `Character.Underlying` (typealias)
+- `Double.Underlying` (typealias)
+- `Duration.Underlying` (typealias)
+- `Float.Underlying` (typealias)
+- `Int.Underlying` (typealias)
+- `Int128.Underlying` (typealias)
+- `Int16.Underlying` (typealias)
+- `Int32.Underlying` (typealias)
+- `Int64.Underlying` (typealias)
+- `Int8.Underlying` (typealias)
+- `MutableRawSpan.Underlying` (typealias)
+- `MutableSpan.Underlying` (typealias)
+- `Never.Underlying` (typealias)
+- `ObjectIdentifier.Underlying` (typealias)
+- `RawSpan.Underlying` (typealias)
+- `Span.Underlying` (typealias)
+- `StaticString.Underlying` (typealias)
+- `String.Underlying` (typealias)
+- `Substring.Underlying` (typealias)
+- `UInt.Underlying` (typealias)
+- `UInt128.Underlying` (typealias)
+- `UInt16.Underlying` (typealias)
+- `UInt32.Underlying` (typealias)
+- `UInt64.Underlying` (typealias)
+- `UInt8.Underlying` (typealias)
+- `Unicode.Scalar.Underlying` (typealias)
+
+### Carrier_Test_Support
+
+- `Fixture` (enum)
+- `Fixture.Description` (struct)
+- `Fixture.Plain` (struct)
+- `Fixture.Plain.Underlying` (typealias)
+- `Fixture.Scoped` (struct)
+- `Fixture.Scoped.Resource` (struct)
+- `Fixture.Scoped.Underlying` (typealias)
+- `Fixture.Unique` (struct)
+- `Fixture.Unique.Resource` (struct)
+- `Fixture.Unique.Underlying` (typealias)
 
 ## Laws
 
-- Round trip: for every conformer `C`, `C(c.underlying)` is the same value as `c`, and `C(u).underlying` is `u`.
-- `init(_:validate:)` runs `validate` once, on the borrowed underlying value, before the carrier exists. If `validate` throws, no carrier is constructed and that error propagates unchanged.
-- A conformer whose `Carrier.Protocol.Underlying` is `Self` gets defaults in which `underlying` yields `self` and `init(_:)` is the identity. The standard-library conformances in this package are all such self-carriers with `Domain` left at `Never`.
-- The bitwise and shift operators are opt-in: only a conformer of `Carrier.Bitwise.Protocol`, whose `Carrier.Protocol.Underlying` is a `FixedWidthInteger`, gets them. They compute on the underlying values and rewrap the result through `init(_:)`, so they run no validation; conform only a carrier whose every underlying value is valid. They are disfavored overloads: an operator declared on the concrete type always wins. Shifts keep `FixedWidthInteger`'s smart-shift behaviour. `isZero` and `isNonZero`, which construct nothing, apply to every carrier whose underlying value is a `FixedWidthInteger` and compare it with `0`.
+- `Carrier.Laws.assignment(_:_:shift:)`
+- `Carrier.Laws.bitwise(_:_:)`
+- `Carrier.Laws.identity(_:observe:)`
+- `Carrier.Laws.rebuild(_:observe:)`
+- `Carrier.Laws.shift(_:by:)`
+- `Carrier.Laws.validation(_:into:observe:)`
+- `Carrier.Laws.wrap(_:into:observe:)`
+- `Carrier.Laws.zero(_:)`
