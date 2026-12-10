@@ -1,5 +1,6 @@
 extension Fixture.Unique {
 
+    @frozen
     public struct Resource: ~Copyable {
         public var raw: Int
 

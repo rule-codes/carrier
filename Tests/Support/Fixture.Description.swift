@@ -1,6 +1,6 @@
 extension Fixture {
 
-    /// The `Underlying` and `Domain` of a carrier, by type identity.
+    @frozen
     public struct Description: Hashable, Sendable {
         public let underlying: ObjectIdentifier
         public let domain: ObjectIdentifier

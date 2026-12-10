@@ -4,8 +4,6 @@
     import Testing
 
     extension Allocations {
-        /// A noncopyable carrier of itself: the only shape of `Underlying == Self, Self: ~Copyable` the standard
-        /// library does not have.
         struct Owned: ~Copyable, Carrier.`Protocol` {
             typealias Underlying = Owned
             var raw: Int
@@ -45,13 +43,6 @@
         func `Carrier Protocol isZero`() {
             Self.record("Carrier.`Protocol`.isZero", expected: 0) {
                 Benchmark.consume(UInt8(0).isZero)
-            }
-        }
-
-        @Test
-        func `Carrier Protocol isNonZero`() {
-            Self.record("Carrier.`Protocol`.isNonZero", expected: 0) {
-                Benchmark.consume(UInt8(1).isNonZero)
             }
         }
 

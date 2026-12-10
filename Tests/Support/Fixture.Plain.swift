@@ -2,6 +2,7 @@ public import Carrier
 
 extension Fixture {
 
+    @frozen
     public struct Plain {
         var _storage: Int
 

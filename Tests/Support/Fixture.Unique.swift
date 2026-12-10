@@ -2,6 +2,7 @@ public import Carrier
 
 extension Fixture {
 
+    @frozen
     public struct Unique: ~Copyable {
         var _storage: Fixture.Unique.Resource
 

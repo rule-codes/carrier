@@ -2,6 +2,7 @@ public import Carrier
 
 extension Fixture {
 
+    @frozen
     public struct Scoped: ~Copyable, ~Escapable {
         var _storage: Fixture.Scoped.Resource
 

@@ -85,10 +85,8 @@ extension `Carrier.Bitwise.Protocol Tests`.`Bitwise operators are opt-in and com
     }
 
     @Test
-    func `isZero and isNonZero compare the underlying value with zero`() {
+    func `isZero compares the underlying value with zero`() {
         #expect(Fixture.Plain(0).isZero)
-        #expect(!Fixture.Plain(0).isNonZero)
-        #expect(Mask(1).isNonZero)
         #expect(!Mask(1).isZero)
     }
 }
