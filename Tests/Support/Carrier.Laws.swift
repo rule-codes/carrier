@@ -2,7 +2,6 @@ public import Carrier
 
 extension Carrier {
 
-    @frozen
     public enum Laws {}
 }
 
