@@ -6,14 +6,11 @@ enum `Carrier.Laws Tests` {}
 extension `Carrier.Laws Tests` {
     @Suite
     struct `Every conformer keeps the laws of Carrier.Protocol` {}
-
-    @Suite
-    struct `Every bitwise conformer keeps the laws of Carrier.Bitwise.Protocol` {}
 }
 
 extension `Carrier.Laws Tests` {
 
-    struct Mask: Carrier.Bitwise.`Protocol` {
+    struct Mask: Carrier.`Protocol` {
         let underlying: UInt16
 
         init(_ underlying: UInt16) {
@@ -111,24 +108,5 @@ extension `Carrier.Laws Tests`.`Every conformer keeps the laws of Carrier.Protoc
         #expect(Carrier.Laws.zero(value))
         #expect(Carrier.Laws.zero(`Carrier.Laws Tests`.Mask(value)))
         #expect(Carrier.Laws.zero(Fixture.Plain(Int(value))))
-    }
-}
-
-extension `Carrier.Laws Tests`.`Every bitwise conformer keeps the laws of Carrier.Bitwise.Protocol` {
-    typealias Mask = `Carrier.Laws Tests`.Mask
-
-    @Test(arguments: [(UInt16(0), UInt16(0)), (0b1100, 0b1010), (0xFFFF, 0x00FF), (0x8000, 0x0001)])
-    func `bitwise operators compute on the underlying values`(lhs: UInt16, rhs: UInt16) {
-        #expect(Carrier.Laws.bitwise(Mask(lhs), Mask(rhs)))
-    }
-
-    @Test(arguments: [-17, -1, 0, 1, 15, 16, 17])
-    func `shifts keep smart shift behaviour`(amount: Int) {
-        #expect(Carrier.Laws.shift(Mask(0b1011_0000_1101), by: amount))
-    }
-
-    @Test(arguments: [-1, 0, 3, 16])
-    func `compound assignments match the binary operators`(amount: Int) {
-        #expect(Carrier.Laws.assignment(Mask(0b1100), Mask(0b1010), shift: amount))
     }
 }

@@ -23,8 +23,6 @@ Class: atom.
 
 - `Bool.Underlying` (typealias)
 - `Carrier` (enum)
-- `Carrier.Bitwise` (enum)
-- `Carrier.Bitwise.Protocol` (protocol)
 - `Carrier.Protocol` (typealias)
 - `Character.Underlying` (typealias)
 - `Double.Underlying` (typealias)
@@ -68,11 +66,8 @@ Class: atom.
 
 ## Laws
 
-- `Carrier.Laws.assignment(_:_:shift:)`
-- `Carrier.Laws.bitwise(_:_:)`
 - `Carrier.Laws.identity(_:observe:)`
 - `Carrier.Laws.rebuild(_:observe:)`
-- `Carrier.Laws.shift(_:by:)`
 - `Carrier.Laws.validation(_:into:observe:)`
 - `Carrier.Laws.wrap(_:into:observe:)`
 - `Carrier.Laws.zero(_:)`
