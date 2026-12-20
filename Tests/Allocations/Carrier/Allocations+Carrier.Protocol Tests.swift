@@ -27,7 +27,7 @@
 
         @Test
         func `Carrier Protocol init of a carrier of itself`() {
-            Self.record("Carrier.`Protocol`.init(_:)", expected: 0) {
+            Self.record("Carrier.`Protocol`.init(_: Carrier.`Protocol`)", expected: 0) {
                 Benchmark.consume(Int(7 as Int))
                 Benchmark.consume(Owned(Owned(raw: 7)).raw)
                 let storage: InlineArray<3, Int> = [1, 2, 3]
