@@ -4,6 +4,14 @@ Use this package when you write code that should accept any value wrapping an un
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/carrier", branch: "main")`
+- `.product(name: "Carrier", package: "carrier")`
+- `.product(name: "Carrier Test Support", package: "carrier")`
+
 ## Products
 
 - `Carrier` (library)
@@ -53,6 +61,7 @@ Class: atom.
 
 ### Carrier_Test_Support
 
+- `Carrier.Laws` (enum)
 - `Fixture` (enum)
 - `Fixture.Description` (struct)
 - `Fixture.Plain` (struct)
