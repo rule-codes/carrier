@@ -8,6 +8,7 @@ extension Carrier.`Protocol` where Underlying == Self, Self: ~Escapable {
 
     @_alwaysEmitIntoClient
     @_lifetime(copy underlying)
+    @_disfavoredOverload
     public init(_ underlying: consuming Self) {
         self = underlying
     }
