@@ -15,8 +15,6 @@ extension `Carrier.Protocol where Self ~Copyable & ~Escapable Tests`.`Carrier in
     @Suite struct `Carrier validation failures propagate their typed errors` {}
 
     @Suite struct `No validated carrier integration cases are defined` {}
-
-    @Suite(.serialized) struct `No validated carrier performance cases are defined` {}
 }
 
 enum Validation: Swift::Error, Sendable {

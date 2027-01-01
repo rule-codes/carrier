@@ -15,8 +15,6 @@ extension `Duration+Carrier Tests`.`Duration preserves its carrier representatio
     @Suite struct `Duration carrier conversion preserves sign precision and large values` {}
 
     @Suite struct `Duration participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Duration carrier performance cases are defined` {}
 }
 
 extension `Duration+Carrier Tests`.`Duration preserves its carrier representation`

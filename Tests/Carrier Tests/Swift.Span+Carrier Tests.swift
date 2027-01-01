@@ -15,8 +15,6 @@ extension `Span+Carrier Tests`.`Span preserves its carrier representation` {
     @Suite struct `Span preserves buffers and satisfies carrier constraints` {}
 
     @Suite struct `Span participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Span carrier performance cases are defined` {}
 }
 
 extension `Span+Carrier Tests`.`Span preserves its carrier representation`

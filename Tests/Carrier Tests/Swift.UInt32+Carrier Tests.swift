@@ -15,8 +15,6 @@ extension `UInt32+Carrier Tests`.`UInt32 preserves its carrier representation` {
     @Suite struct `UInt32 carrier conversions preserve boundary values` {}
 
     @Suite struct `UInt32 participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No UInt32 carrier performance cases are defined` {}
 }
 
 extension `UInt32+Carrier Tests`.`UInt32 preserves its carrier representation`

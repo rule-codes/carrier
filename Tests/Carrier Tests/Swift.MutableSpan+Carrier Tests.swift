@@ -15,8 +15,6 @@ extension `MutableSpan+Carrier Tests`.`MutableSpan preserves its carrier represe
     @Suite struct `MutableSpan preserves buffers and satisfies carrier constraints` {}
 
     @Suite struct `No MutableSpan carrier integration cases are defined` {}
-
-    @Suite(.serialized) struct `No MutableSpan carrier performance cases are defined` {}
 }
 
 extension `MutableSpan+Carrier Tests`.`MutableSpan preserves its carrier representation`

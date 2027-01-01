@@ -15,8 +15,6 @@ extension `Int+Carrier Tests`.`Int preserves its carrier representation` {
     @Suite struct `Int carrier conversions preserve boundary values` {}
 
     @Suite struct `Int participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Int carrier performance cases are defined` {}
 }
 
 extension `Int+Carrier Tests`.`Int preserves its carrier representation`

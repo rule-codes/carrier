@@ -15,8 +15,6 @@ extension `Unicode.Scalar+Carrier Tests`.`Unicode.Scalar preserves its carrier r
     @Suite struct `Unicode.Scalar carrier conversion preserves text boundaries and Unicode content` {}
 
     @Suite struct `Unicode.Scalar participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Unicode.Scalar carrier performance cases are defined` {}
 }
 
 extension `Unicode.Scalar+Carrier Tests`.`Unicode.Scalar preserves its carrier representation`

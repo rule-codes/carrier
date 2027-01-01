@@ -15,8 +15,6 @@ extension `UInt8+Carrier Tests`.`UInt8 preserves its carrier representation` {
     @Suite struct `UInt8 carrier conversions preserve boundary values` {}
 
     @Suite struct `UInt8 participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No UInt8 carrier performance cases are defined` {}
 }
 
 extension `UInt8+Carrier Tests`.`UInt8 preserves its carrier representation`

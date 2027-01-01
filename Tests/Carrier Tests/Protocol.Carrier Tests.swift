@@ -15,8 +15,6 @@ extension `Protocol.Carrier Tests`.`Carrier constraints expose underlying values
     @Suite struct `No carrier protocol boundary cases are defined` {}
 
     @Suite struct `Generic carrier dispatch preserves associated types and domains` {}
-
-    @Suite(.serialized) struct `No carrier protocol performance cases are defined` {}
 }
 
 extension `Protocol.Carrier Tests`.`Carrier constraints expose underlying values and domains`

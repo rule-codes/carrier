@@ -15,8 +15,6 @@ extension `Bool+Carrier Tests`.`Bool preserves its carrier representation` {
     @Suite struct `False Boolean values preserve their carrier representation` {}
 
     @Suite struct `Bool participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Bool carrier performance cases are defined` {}
 }
 
 extension `Bool+Carrier Tests`.`Bool preserves its carrier representation`

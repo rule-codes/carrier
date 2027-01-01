@@ -15,8 +15,6 @@ extension `Float+Carrier Tests`.`Float preserves its carrier representation` {
     @Suite struct `Float carrier conversions preserve exceptional floating point values` {}
 
     @Suite struct `Float participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Float carrier performance cases are defined` {}
 }
 
 extension `Float+Carrier Tests`.`Float preserves its carrier representation`

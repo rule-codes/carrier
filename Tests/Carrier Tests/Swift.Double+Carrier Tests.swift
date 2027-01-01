@@ -15,8 +15,6 @@ extension `Double+Carrier Tests`.`Double preserves its carrier representation` {
     @Suite struct `Double carrier conversions preserve exceptional floating point values` {}
 
     @Suite struct `Double participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Double carrier performance cases are defined` {}
 }
 
 extension `Double+Carrier Tests`.`Double preserves its carrier representation`

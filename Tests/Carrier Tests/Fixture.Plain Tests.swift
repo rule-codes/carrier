@@ -15,8 +15,6 @@ extension `Fixture.Plain Tests`.`Plain carriers preserve their stored integer va
     @Suite struct `Plain carriers preserve integer extremes` {}
 
     @Suite struct `Plain carriers expose their underlying integer and default domain` {}
-
-    @Suite(.serialized) struct `No plain carrier performance cases are defined` {}
 }
 
 extension `Fixture.Plain Tests`.`Plain carriers preserve their stored integer values`

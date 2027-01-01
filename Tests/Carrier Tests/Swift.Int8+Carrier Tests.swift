@@ -15,8 +15,6 @@ extension `Int8+Carrier Tests`.`Int8 preserves its carrier representation` {
     @Suite struct `Int8 carrier conversions preserve boundary values` {}
 
     @Suite struct `Int8 participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Int8 carrier performance cases are defined` {}
 }
 
 extension `Int8+Carrier Tests`.`Int8 preserves its carrier representation`

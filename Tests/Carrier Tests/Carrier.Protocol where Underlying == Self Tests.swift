@@ -15,8 +15,6 @@ extension `Carrier.Protocol where Underlying == Self Tests`.`Self carriers recei
     @Suite struct `No self carrier boundary cases are defined` {}
 
     @Suite struct `Self carriers satisfy generic underlying type constraints` {}
-
-    @Suite(.serialized) struct `No self carrier performance cases are defined` {}
 }
 
 private struct Cardinal: Carrier.`Protocol` {

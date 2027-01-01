@@ -15,8 +15,6 @@ extension `ObjectIdentifier+Carrier Tests`.`ObjectIdentifier preserves its carri
     @Suite struct `ObjectIdentifier carrier values distinguish separate instances` {}
 
     @Suite struct `ObjectIdentifier participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No ObjectIdentifier carrier performance cases are defined` {}
 }
 
 private final class Token {}

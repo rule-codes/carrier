@@ -15,8 +15,6 @@ extension `Character+Carrier Tests`.`Character preserves its carrier representat
     @Suite struct `Character carrier conversion preserves text boundaries and Unicode content` {}
 
     @Suite struct `Character participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Character carrier performance cases are defined` {}
 }
 
 extension `Character+Carrier Tests`.`Character preserves its carrier representation`

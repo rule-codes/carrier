@@ -17,8 +17,6 @@ import Testing
         @Suite struct `Float16 carrier conversions preserve exceptional floating point values` {}
 
         @Suite struct `Float16 participates in generic carrier APIs` {}
-
-        @Suite(.serialized) struct `No Float16 carrier performance cases are defined` {}
     }
 
     extension `Float16+Carrier Tests`.`Float16 preserves its carrier representation`

@@ -15,8 +15,6 @@ extension `Fixture.Unique Tests`.`Unique carriers lend noncopyable underlying va
     @Suite struct `Unique carriers preserve zero and negative values` {}
 
     @Suite struct `Unique carriers satisfy generic carrier requirements` {}
-
-    @Suite(.serialized) struct `No unique carrier performance cases are defined` {}
 }
 
 extension `Fixture.Unique Tests`.`Unique carriers lend noncopyable underlying values`

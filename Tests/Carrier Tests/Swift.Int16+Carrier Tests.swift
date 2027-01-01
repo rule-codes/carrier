@@ -15,8 +15,6 @@ extension `Int16+Carrier Tests`.`Int16 preserves its carrier representation` {
     @Suite struct `Int16 carrier conversions preserve boundary values` {}
 
     @Suite struct `Int16 participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Int16 carrier performance cases are defined` {}
 }
 
 extension `Int16+Carrier Tests`.`Int16 preserves its carrier representation`

@@ -15,8 +15,6 @@ extension `RawSpan+Carrier Tests`.`RawSpan preserves its carrier representation`
     @Suite struct `RawSpan preserves buffers and satisfies carrier constraints` {}
 
     @Suite struct `No RawSpan carrier integration cases are defined` {}
-
-    @Suite(.serialized) struct `No RawSpan carrier performance cases are defined` {}
 }
 
 extension `RawSpan+Carrier Tests`.`RawSpan preserves its carrier representation`

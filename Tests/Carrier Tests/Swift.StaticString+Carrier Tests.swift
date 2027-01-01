@@ -15,8 +15,6 @@ extension `StaticString+Carrier Tests`.`StaticString preserves its carrier repre
     @Suite struct `StaticString carrier conversion preserves text boundaries and Unicode content` {}
 
     @Suite struct `StaticString participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No StaticString carrier performance cases are defined` {}
 }
 
 extension `StaticString+Carrier Tests`.`StaticString preserves its carrier representation`

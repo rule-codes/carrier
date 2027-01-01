@@ -15,8 +15,6 @@ extension `UInt16+Carrier Tests`.`UInt16 preserves its carrier representation` {
     @Suite struct `UInt16 carrier conversions preserve boundary values` {}
 
     @Suite struct `UInt16 participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No UInt16 carrier performance cases are defined` {}
 }
 
 extension `UInt16+Carrier Tests`.`UInt16 preserves its carrier representation`

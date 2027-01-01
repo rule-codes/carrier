@@ -15,8 +15,6 @@ extension `Substring+Carrier Tests`.`Substring preserves its carrier representat
     @Suite struct `Substring carrier conversion preserves text boundaries and Unicode content` {}
 
     @Suite struct `Substring participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No Substring carrier performance cases are defined` {}
 }
 
 extension `Substring+Carrier Tests`.`Substring preserves its carrier representation`

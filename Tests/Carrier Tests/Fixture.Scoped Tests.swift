@@ -15,8 +15,6 @@ extension `Fixture.Scoped Tests`.`Scoped carriers preserve noncopyable and nones
     @Suite struct `Scoped carriers preserve zero and negative values` {}
 
     @Suite struct `Scoped carriers satisfy generic carrier requirements` {}
-
-    @Suite(.serialized) struct `No scoped carrier performance cases are defined` {}
 }
 
 extension `Fixture.Scoped Tests`.`Scoped carriers preserve noncopyable and nonescapable capabilities`

@@ -15,8 +15,6 @@ extension `Never+Carrier Tests`.`Never satisfies carrier requirements at the typ
     @Suite struct `Never exposes its carrier associated types without constructing values` {}
 
     @Suite struct `No Never carrier integration cases are defined` {}
-
-    @Suite(.serialized) struct `No Never carrier performance cases are defined` {}
 }
 
 extension `Never+Carrier Tests`.`Never satisfies carrier requirements at the type level`

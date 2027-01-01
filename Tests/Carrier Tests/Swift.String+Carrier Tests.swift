@@ -15,8 +15,6 @@ extension `String+Carrier Tests`.`String preserves its carrier representation` {
     @Suite struct `String carrier conversion preserves text boundaries and Unicode content` {}
 
     @Suite struct `String participates in generic carrier APIs` {}
-
-    @Suite(.serialized) struct `No String carrier performance cases are defined` {}
 }
 
 extension `String+Carrier Tests`.`String preserves its carrier representation`
